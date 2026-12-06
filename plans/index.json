@@ -1,11 +1,16 @@
 {
   "schemaVersion": 1,
-  "latestMonth": "2026-11",
+  "latestMonth": "2026-12",
   "plans": [
     {
       "month": "2026-11",
       "file": "2026-11.json",
       "sha256": "7252cac8470ce4b15687b4266f7c5699079e7f56fb678568c02e7d75030d85f3"
+    },
+    {
+      "month": "2026-12",
+      "file": "2026-12.json",
+      "sha256": "9c4102214f4484136bfad880c554d78da55b25c9ff82485488eb81ed8260ea11"
     }
   ]
 }
