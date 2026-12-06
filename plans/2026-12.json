@@ -1,0 +1,603 @@
+{
+  "schemaVersion": 2,
+  "planId": "forge-hyrox-foundation-2026-12-07",
+  "month": "2026-12",
+  "startDate": "2026-12-07",
+  "title": "HYROX foundation · 7 December 2026",
+  "description": "Four weeks, 7 Dec 2026–3 Jan 2027. Two station-first strength gym sessions, one HYROX skills session and two weekly runs. Technique and aerobic foundation after illness, not a race simulation. Target: HYROX London Olympia 24 Apr–2 May 2027; division and loads not assumed.",
+  "schedule": [
+    {
+      "day": "Monday",
+      "type": "gym",
+      "sessionId": "A",
+      "note": "Strength A · legs, back, chest and trunk. Week 1: RPE 6, 2 sets of main moves; make all sets at each station before changing machines. 40–55 min."
+    },
+    {
+      "day": "Tuesday",
+      "type": "run",
+      "note": "Run 1: Week 1 25–30 min EASY conversational; W2 30–40 min incl 4×2 min controlled quicker with 2 min easy; W3 35–45 min incl 4×3 min controlled quicker with 2 min easy; W4 25–35 min easy deload. Walk breaks acceptable; no all-out efforts."
+    },
+    {
+      "day": "Wednesday",
+      "type": "gym",
+      "sessionId": "B",
+      "note": "Strength B · hip hinge/glutes, single-leg, shoulder, carries. Remain at each machine for all sets. 40–55 min."
+    },
+    {
+      "day": "Thursday",
+      "type": "recovery",
+      "note": "Rest, a short walk, or 10–20 min mobility. Optional 10–15 min very light HYROX technique ONLY if fresh and equipment available; not a sixth hard workout."
+    },
+    {
+      "day": "Friday",
+      "type": "gym",
+      "sessionId": "C",
+      "note": "HYROX skills session: easy jog/run-to-station, SkiErg, row, sled push/pull, burpees, carries, lunges, wall balls. Weeks 1/4 one easy pass per skill, Weeks 2/3 two easy passes at each station. Use substitutions where machines absent. 40–65 min."
+    },
+    {
+      "day": "Saturday",
+      "type": "run",
+      "note": "Run 2: easy endurance only, W1 35–40 min, W2 40–50 min, W3 45–55 min, W4 35–45 min. Conversational effort, no speed work. Shorten if the Friday HYROX session leaves residual fatigue."
+    },
+    {
+      "day": "Sunday",
+      "type": "rest",
+      "note": "Full rest or gentle walk. If illness symptoms recur, decrease training and seek clinical advice for abnormal fatigue, chest pain, palpitations or breathlessness."
+    }
+  ],
+  "progression": [
+    {
+      "week": 1,
+      "label": "7–13 Dec · Technique and easy return",
+      "roundDelta": -1,
+      "conditioningRoundDelta": -1,
+      "intensity": "RPE 5–6 on all lifts and HYROX skills, 3–4 reps in reserve. Two sets of main lifts; one set per support/functional station. No heavy sleds or fast intervals."
+    },
+    {
+      "week": 2,
+      "label": "14–20 Dec · Build skills and volume",
+      "roundDelta": 0,
+      "conditioningRoundDelta": 0,
+      "intensity": "RPE 6–7 on lifting; 2–3 reps in reserve. 3 main sets, 2 support sets and 2 easy passes per HYROX movement. Keep breathing controlled."
+    },
+    {
+      "week": 3,
+      "label": "21–27 Dec · Consolidate race skills",
+      "roundDelta": 0,
+      "conditioningRoundDelta": 0,
+      "intensity": "RPE 6–7; improve consistency and transitions before increasing loads. 3 sets main lifts, 2 skills passes; reduce 20–30% if travel, sleep or recovery deteriorates."
+    },
+    {
+      "week": 4,
+      "label": "28 Dec–3 Jan · Deload and reassess",
+      "roundDelta": -1,
+      "conditioningRoundDelta": -1,
+      "intensity": "RPE 5–6; 2 main sets and 1 skills pass; no race simulation. Maintain movement, review run comfort and identify equipment gaps for next block."
+    }
+  ],
+  "sessions": [
+    {
+      "id": "A",
+      "title": "Strength A · full body",
+      "tag": "MON / STRENGTH",
+      "focus": "Legs, posterior chain, pull, push, core",
+      "description": "Straight sets at one machine before moving. 2–3 repetitions in reserve; work intervals are time caps, not rep targets. Prioritise joint tolerance and form.",
+      "blocks": [
+        {
+          "title": "Movement preparation · 5–7 min",
+          "kind": "warmup",
+          "rounds": 1,
+          "stationTransitionSeconds": 8,
+          "restBetweenRoundsSeconds": 0,
+          "blockTransitionSeconds": 65,
+          "stations": [
+            {
+              "name": "Fast walk or easy cycle",
+              "seconds": 50,
+              "cue": "Easy, warm up gradually. No breathlessness.",
+              "alternative": "Easy treadmill walk"
+            },
+            {
+              "name": "Hip hinge drill",
+              "seconds": 35,
+              "cue": "Hips back, neutral spine, no weight.",
+              "alternative": ""
+            },
+            {
+              "name": "Bodyweight squats",
+              "seconds": 35,
+              "cue": "Controlled range, heels down; keep two feet planted.",
+              "alternative": ""
+            },
+            {
+              "name": "Arm circles and shoulder rolls",
+              "seconds": 30,
+              "cue": "Slow comfortable circles, relax shoulders.",
+              "alternative": ""
+            },
+            {
+              "name": "Alternating reverse lunges",
+              "seconds": 35,
+              "cue": "Bodyweight, alternate smoothly; use support if needed.",
+              "alternative": ""
+            },
+            {
+              "name": "Standing trunk rotations",
+              "seconds": 30,
+              "cue": "Gentle upper-back rotation; don't twist your lumbar spine.",
+              "alternative": ""
+            }
+          ]
+        },
+        {
+          "title": "Strength stations · legs and upper back",
+          "kind": "strength",
+          "rounds": 3,
+          "stationTransitionSeconds": 85,
+          "restBetweenRoundsSeconds": 105,
+          "blockTransitionSeconds": 75,
+          "stations": [
+            {
+              "name": "Leg press",
+              "seconds": 55,
+              "cue": "8–12 smooth reps; RPE per week, no breath-holding. Finish early when reps complete.",
+              "alternative": "Goblet squat"
+            },
+            {
+              "name": "Lat pulldown",
+              "seconds": 55,
+              "cue": "8–12 smooth reps; pull bar to upper chest, shoulders down.",
+              "alternative": "Assisted pull-up or seated cable row"
+            }
+          ]
+        },
+        {
+          "title": "Strength stations · hinge and chest",
+          "kind": "strength",
+          "rounds": 3,
+          "stationTransitionSeconds": 85,
+          "restBetweenRoundsSeconds": 105,
+          "blockTransitionSeconds": 75,
+          "stations": [
+            {
+              "name": "Dumbbell Romanian deadlift",
+              "seconds": 55,
+              "cue": "8–10 reps; hips move back, dumbbells stay close, neutral spine.",
+              "alternative": "Cable pull-through (light)"
+            },
+            {
+              "name": "Dumbbell bench press",
+              "seconds": 55,
+              "cue": "8–12 reps; stable feet, wrists stacked over elbows.",
+              "alternative": "Machine chest press"
+            }
+          ]
+        },
+        {
+          "title": "Support · anti-rotation and calves",
+          "kind": "accessory",
+          "rounds": 2,
+          "stationTransitionSeconds": 85,
+          "restBetweenRoundsSeconds": 75,
+          "blockTransitionSeconds": 70,
+          "stations": [
+            {
+              "name": "Pallof press",
+              "seconds": 75,
+              "cue": "8–10 controlled presses each side; resist rotation.",
+              "alternative": "Dead bug"
+            },
+            {
+              "name": "Standing calf raises",
+              "seconds": 45,
+              "cue": "12–15 reps; pause top and bottom.",
+              "alternative": "Bodyweight calf raise"
+            }
+          ]
+        },
+        {
+          "title": "Easy aerobic finish",
+          "kind": "conditioning",
+          "rounds": 1,
+          "stationTransitionSeconds": 0,
+          "restBetweenRoundsSeconds": 0,
+          "blockTransitionSeconds": 65,
+          "stations": [
+            {
+              "name": "Stationary bike · moderate effort",
+              "seconds": 150,
+              "cue": "Easy-to-moderate, conversational pace. Stop if recovery is poor.",
+              "alternative": "Easy treadmill walk"
+            }
+          ]
+        },
+        {
+          "title": "Cooldown and breathing",
+          "kind": "mobility",
+          "rounds": 1,
+          "stationTransitionSeconds": 10,
+          "restBetweenRoundsSeconds": 0,
+          "blockTransitionSeconds": 0,
+          "stations": [
+            {
+              "name": "Half-kneeling hip flexor stretch",
+              "seconds": 35,
+              "cue": "Gentle stretch each side; do not force range.",
+              "alternative": ""
+            },
+            {
+              "name": "Hamstring stretch",
+              "seconds": 35,
+              "cue": "Comfortable stretch, avoid rounding through the back.",
+              "alternative": ""
+            },
+            {
+              "name": "Slow nasal breathing",
+              "seconds": 45,
+              "cue": "Relax breathing and allow your heart rate to settle.",
+              "alternative": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Strength B · HYROX support",
+      "tag": "WED / STRENGTH",
+      "focus": "Hip drive, unilateral strength, shoulders, grip",
+      "description": "Maintain strength and functional capacity for future sled work, carries, lunges and wall balls. Station-first sets, no equipment circuits.",
+      "blocks": [
+        {
+          "title": "Movement preparation · 5–7 min",
+          "kind": "warmup",
+          "rounds": 1,
+          "stationTransitionSeconds": 8,
+          "restBetweenRoundsSeconds": 0,
+          "blockTransitionSeconds": 65,
+          "stations": [
+            {
+              "name": "Fast walk or easy cycle",
+              "seconds": 50,
+              "cue": "Easy, warm up gradually. No breathlessness.",
+              "alternative": "Easy treadmill walk"
+            },
+            {
+              "name": "Hip hinge drill",
+              "seconds": 35,
+              "cue": "Hips back, neutral spine, no weight.",
+              "alternative": ""
+            },
+            {
+              "name": "Bodyweight squats",
+              "seconds": 35,
+              "cue": "Controlled range, heels down; keep two feet planted.",
+              "alternative": ""
+            },
+            {
+              "name": "Arm circles and shoulder rolls",
+              "seconds": 30,
+              "cue": "Slow comfortable circles, relax shoulders.",
+              "alternative": ""
+            },
+            {
+              "name": "Alternating reverse lunges",
+              "seconds": 35,
+              "cue": "Bodyweight, alternate smoothly; use support if needed.",
+              "alternative": ""
+            },
+            {
+              "name": "Standing trunk rotations",
+              "seconds": 30,
+              "cue": "Gentle upper-back rotation; don't twist your lumbar spine.",
+              "alternative": ""
+            }
+          ]
+        },
+        {
+          "title": "Strength stations · posterior chain and pulling",
+          "kind": "strength",
+          "rounds": 3,
+          "stationTransitionSeconds": 85,
+          "restBetweenRoundsSeconds": 105,
+          "blockTransitionSeconds": 75,
+          "stations": [
+            {
+              "name": "Hip thrust machine",
+              "seconds": 55,
+              "cue": "8–12 controlled reps; brace and extend hips without over-arching.",
+              "alternative": "Bodyweight glute bridge"
+            },
+            {
+              "name": "Seated cable row",
+              "seconds": 55,
+              "cue": "8–12 smooth reps; pull to lower ribs without swinging.",
+              "alternative": "Chest-supported row"
+            }
+          ]
+        },
+        {
+          "title": "Strength stations · unilateral legs and shoulders",
+          "kind": "strength",
+          "rounds": 3,
+          "stationTransitionSeconds": 85,
+          "restBetweenRoundsSeconds": 105,
+          "blockTransitionSeconds": 75,
+          "stations": [
+            {
+              "name": "Alternating step-ups",
+              "seconds": 75,
+              "cue": "8–10 reps per side; low step and controlled lowering.",
+              "alternative": "Alternating reverse lunges"
+            },
+            {
+              "name": "Seated shoulder press",
+              "seconds": 55,
+              "cue": "8–12 controlled reps; avoid shrugging or leaning back.",
+              "alternative": "Incline dumbbell press"
+            }
+          ]
+        },
+        {
+          "title": "HYROX strength support · grip and upper back",
+          "kind": "accessory",
+          "rounds": 2,
+          "stationTransitionSeconds": 85,
+          "restBetweenRoundsSeconds": 75,
+          "blockTransitionSeconds": 65,
+          "stations": [
+            {
+              "name": "Farmer carry",
+              "seconds": 45,
+              "cue": "Walk tall for 30–40 sec; choose manageable dumbbells or kettlebells.",
+              "alternative": "Light dumbbell suitcase hold"
+            },
+            {
+              "name": "Cable face pull",
+              "seconds": 45,
+              "cue": "10–15 reps; pull rope to eye level, shoulders relaxed.",
+              "alternative": "Band face pull"
+            }
+          ]
+        },
+        {
+          "title": "Controlled aerobic finish",
+          "kind": "conditioning",
+          "rounds": 1,
+          "stationTransitionSeconds": 0,
+          "restBetweenRoundsSeconds": 0,
+          "blockTransitionSeconds": 65,
+          "stations": [
+            {
+              "name": "Stationary bicycle · brisk",
+              "seconds": 150,
+              "cue": "Light-to-moderate steady aerobic; not a sprint.",
+              "alternative": "Easy walk"
+            }
+          ]
+        },
+        {
+          "title": "Cooldown and breathing",
+          "kind": "mobility",
+          "rounds": 1,
+          "stationTransitionSeconds": 10,
+          "restBetweenRoundsSeconds": 0,
+          "blockTransitionSeconds": 0,
+          "stations": [
+            {
+              "name": "Half-kneeling hip flexor stretch",
+              "seconds": 35,
+              "cue": "Gentle stretch each side; do not force range.",
+              "alternative": ""
+            },
+            {
+              "name": "Hamstring stretch",
+              "seconds": 35,
+              "cue": "Comfortable stretch, avoid rounding through the back.",
+              "alternative": ""
+            },
+            {
+              "name": "Slow nasal breathing",
+              "seconds": 45,
+              "cue": "Relax breathing and allow your heart rate to settle.",
+              "alternative": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "title": "HYROX skills · foundation",
+      "tag": "FRI / HYROX",
+      "focus": "SkiErg, sled push/pull, rower, burpees, carries, sandbag lunges, wall balls",
+      "description": "Technical introduction to all eight HYROX workout stations without race weights or all-out efforts. Station-by-station; pause or substitute if your gym lacks equipment. This is NOT an eight-run race simulation.",
+      "blocks": [
+        {
+          "title": "Movement preparation · 5–7 min",
+          "kind": "warmup",
+          "rounds": 1,
+          "stationTransitionSeconds": 8,
+          "restBetweenRoundsSeconds": 0,
+          "blockTransitionSeconds": 65,
+          "stations": [
+            {
+              "name": "Fast walk or easy cycle",
+              "seconds": 50,
+              "cue": "Easy, warm up gradually. No breathlessness.",
+              "alternative": "Easy treadmill walk"
+            },
+            {
+              "name": "Hip hinge drill",
+              "seconds": 35,
+              "cue": "Hips back, neutral spine, no weight.",
+              "alternative": ""
+            },
+            {
+              "name": "Bodyweight squats",
+              "seconds": 35,
+              "cue": "Controlled range, heels down; keep two feet planted.",
+              "alternative": ""
+            },
+            {
+              "name": "Arm circles and shoulder rolls",
+              "seconds": 30,
+              "cue": "Slow comfortable circles, relax shoulders.",
+              "alternative": ""
+            },
+            {
+              "name": "Alternating reverse lunges",
+              "seconds": 35,
+              "cue": "Bodyweight, alternate smoothly; use support if needed.",
+              "alternative": ""
+            },
+            {
+              "name": "Standing trunk rotations",
+              "seconds": 30,
+              "cue": "Gentle upper-back rotation; don't twist your lumbar spine.",
+              "alternative": ""
+            }
+          ]
+        },
+        {
+          "title": "Running-to-station preparation",
+          "kind": "conditioning",
+          "rounds": 1,
+          "stationTransitionSeconds": 0,
+          "restBetweenRoundsSeconds": 0,
+          "blockTransitionSeconds": 70,
+          "stations": [
+            {
+              "name": "Fast walk or easy cycle",
+              "seconds": 210,
+              "cue": "Use treadmill easy jog or fast walk; keep it conversational. This is a gentle run-to-workstation primer, not a test.",
+              "alternative": "Easy cycle"
+            }
+          ]
+        },
+        {
+          "title": "HYROX erg skills · SkiErg and rower",
+          "kind": "conditioning",
+          "rounds": 2,
+          "stationTransitionSeconds": 80,
+          "restBetweenRoundsSeconds": 45,
+          "blockTransitionSeconds": 80,
+          "stations": [
+            {
+              "name": "SkiErg · technique",
+              "seconds": 100,
+              "cue": "Light to moderate resistance; tall reach then drive arms down with core, 60–100 sec. Substitute lat pulldown if no SkiErg.",
+              "alternative": "Lat pulldown"
+            },
+            {
+              "name": "RowErg · technique",
+              "seconds": 100,
+              "cue": "Smooth leg-drive then torso/arms, relaxed return; technique over speed. Substitute stationary bike if rower unavailable.",
+              "alternative": "Stationary bike · brisk"
+            }
+          ]
+        },
+        {
+          "title": "HYROX sled practice · push and pull",
+          "kind": "conditioning",
+          "rounds": 2,
+          "stationTransitionSeconds": 75,
+          "restBetweenRoundsSeconds": 65,
+          "blockTransitionSeconds": 80,
+          "stations": [
+            {
+              "name": "Sled push",
+              "seconds": 45,
+              "cue": "Technique/light sled only: hands on uprights, braced trunk, short powerful steps. If sled not available do leg press.",
+              "alternative": "Leg press"
+            },
+            {
+              "name": "Sled pull",
+              "seconds": 45,
+              "cue": "Light sled with rope; keep back braced, hand-over-hand pull, walk steadily. If no sled use seated cable row.",
+              "alternative": "Seated cable row"
+            }
+          ]
+        },
+        {
+          "title": "HYROX functional skills · movement quality",
+          "kind": "conditioning",
+          "rounds": 2,
+          "stationTransitionSeconds": 80,
+          "restBetweenRoundsSeconds": 55,
+          "blockTransitionSeconds": 70,
+          "stations": [
+            {
+              "name": "Burpee broad jumps",
+              "seconds": 35,
+              "cue": "Smooth controlled burpee into a small broad jump; no maximal jumping. Substitute step-back burpee.",
+              "alternative": "Bodyweight squats"
+            },
+            {
+              "name": "Farmer carry",
+              "seconds": 40,
+              "cue": "Tall posture, level shoulders, 30–40 sec of steady walking.",
+              "alternative": "Dumbbell carry"
+            },
+            {
+              "name": "Sandbag walking lunges",
+              "seconds": 45,
+              "cue": "Initially bodyweight or very light sandbag; knee and trunk control; alternate legs.",
+              "alternative": "Alternating reverse lunges"
+            },
+            {
+              "name": "Wall balls",
+              "seconds": 45,
+              "cue": "Light ball and lower target; full squat then coordinated press to target; avoid maximal volumes.",
+              "alternative": "Bodyweight squats"
+            }
+          ]
+        },
+        {
+          "title": "Cooldown and breathing",
+          "kind": "mobility",
+          "rounds": 1,
+          "stationTransitionSeconds": 10,
+          "restBetweenRoundsSeconds": 0,
+          "blockTransitionSeconds": 0,
+          "stations": [
+            {
+              "name": "Half-kneeling hip flexor stretch",
+              "seconds": 35,
+              "cue": "Gentle stretch each side; do not force range.",
+              "alternative": ""
+            },
+            {
+              "name": "Hamstring stretch",
+              "seconds": 35,
+              "cue": "Comfortable stretch, avoid rounding through the back.",
+              "alternative": ""
+            },
+            {
+              "name": "Slow nasal breathing",
+              "seconds": 45,
+              "cue": "Relax breathing and allow your heart rate to settle.",
+              "alternative": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "rules": [
+    "Start on Monday 7 December 2026. This block runs four weeks to Sunday 3 January 2027.",
+    "No maximal lifts, maximal sled loads, or full HYROX simulations during this foundation block.",
+    "HYROX stations represent skills practice, not official race-standard distances or weights. Division/race load is not yet confirmed.",
+    "Complete all prescribed sets at each gym station before moving to another area; when equipment is unavailable use listed alternatives or pause.",
+    "Resistance sets are repetition-based; work timer is a cap. Stop a set when reps are complete or form is degrading.",
+    "If recovering from illness or if abnormal symptoms recur, reduce or stop training; persistent chest pain, palpitations or disproportionate breathlessness requires clinical assessment.",
+    "Keep Tuesday and Saturday runs conversational in Week 1; introduce controlled faster running only after recovered and tolerating training.",
+    "Friday functional workout remains controlled so Saturday easy run is achievable. Thursday is not a hard workout.",
+    "HYROX-specific station names newly added to this plan may display a generic image in Forge Coach v2.5; rely on the detailed station cue, verify machine technique with gym staff, or use the named safer alternative."
+  ],
+  "sources": [
+    "HYROX official race format: https://hyrox.com/the-fitness-race/",
+    "HYROX London Olympia 2027: https://hyrox.com/event/hyrox-london-olympia-2/",
+    "IOC return-to-sport guidance following acute respiratory illness: https://bjsm.bmj.com/content/56/19/1066"
+  ]
+}
